@@ -135,7 +135,7 @@ UI with thumbnails (Streamlit)
 
 🎬 Demo Video
 
-👉 (https://drive.google.com/file/d/1wdiHLv1BJk1BBWgG5NVlGfy0rna6eyst/view?usp=drive_link
+👉 (https://drive.google.com/file/d/1wdiHLv1BJk1BBWgG5NVlGfy0rna6eyst/view
 )
 
 📁 Output Files
