@@ -76,12 +76,12 @@ source venv/bin/activate
 # Install dependencies
 pip install -r requirements.txt
 
-## ▶️ How to Run
+▶️ How to Run
 Step 1: Add Video
 
 Place your video here:
-
 data/videos/sample.mp4
+
 Step 2: Run Indexing
 python run_indexing.py
 
@@ -109,31 +109,34 @@ http://127.0.0.1:8000/search?q=person walking
   ]
 }
 ⚡ Performance
-Metric	Value
-Indexing Speed	~1–2 FPS
-Query Latency	< 200 ms
-Memory Usage	~1 GB
+| Metric         | Value    |
+| -------------- | -------- |
+| Indexing Speed | ~1–2 FPS |
+| Query Latency  | < 200 ms |
+| Memory Usage   | ~1 GB    |
+
 🧠 Design Decisions
 CLIP: Enables semantic understanding of images and text
 FAISS: Efficient ANN search for fast retrieval
 Frame Sampling (1 FPS): Reduces redundancy while preserving context
 Lazy Loading: Prevents API startup delay and crashes
+
 ⚠️ Limitations
 Frame-level understanding only
 No temporal context (sequence understanding)
 No re-ranking stage
 CPU-only execution (slower than GPU)
+
 🔮 Future Improvements
 Temporal modeling (video clips instead of frames)
 Query decomposition (complex queries)
 Re-ranking using cross-modal models
 UI with thumbnails (Streamlit)
 
+🎬 Demo Video
 
-##🎬 Demo Video
-https://drive.google.com/file/d/1wdiHLv1BJk1BBWgG5NVlGfy0rna6eyst/view?usp=drive_link
-
- 
+👉 (https://drive.google.com/file/d/1wdiHLv1BJk1BBWgG5NVlGfy0rna6eyst/view?usp=drive_link
+)
 
 📁 Output Files
 data/index.faiss → vector index
