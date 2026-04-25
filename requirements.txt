@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+opencv-python
+torch
+transformers
+faiss-cpu
+numpy
+Pillow
+tqdm

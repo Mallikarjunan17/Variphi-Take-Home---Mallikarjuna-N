@@ -1,0 +1,17 @@
+venv/
+venv310/
+__pycache__/
+*.pyc
+
+# Data files
+data/frames/
+data/videos/
+data/index.faiss
+data/metadata.json
+data/embeddings.npy
+
+# Results
+results/results.json
+
+# Mac
+.DS_Store
